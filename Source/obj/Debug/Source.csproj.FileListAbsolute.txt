@@ -1,0 +1,7 @@
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Tunnelrat\Assemblies\Source.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Tunnelrat\Assemblies\Source.pdb
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Tunnelrat\Source\obj\Debug\Source.csproj.AssemblyReference.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Tunnelrat\Source\obj\Debug\Source.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Tunnelrat\Source\obj\Debug\Source.csproj.Up2Date
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Tunnelrat\Source\obj\Debug\Source.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Tunnelrat\Source\obj\Debug\Source.pdb

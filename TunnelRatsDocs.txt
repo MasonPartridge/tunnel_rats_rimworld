@@ -1,0 +1,36 @@
+## Tunnelrat Xenotype Description
+
+The Tunnelrats xenotype, a small and weak peoples, but masters of guerrilla warfare. They are not snipers like impids the nor hand to hand experts like the dirtmoles, prefering short range ballistics like shotguns and smgs due to their nearsightedness. The Tunnelrats are the genetic left overs of a genetics program to raise an army of easily replenisable urban fighters to throw into urban combat environments. Their smaller size and heighted senses from their large ears allow them to manuver through these dangerous environments assisted by their heavy tail and specialized legs grant an ability to climb and navigate difficult terrain easier.
+
+## Adaptation Shots
+
+Expensive medical toxins which temporarily prepares the body for the use of hard stimulants and combat drugs. When under the effects of these drugs they prevent overdoses and addictions. There is a drug for Go-juice, Luci, wake-up, and yayo / flake. Expensive but allows for the abuse of hard drugs during combat situations.
+
+## Nearsightedness rework
+
+Glasses or bionic eyes can now negate the effects of near sightedness  
+
+## Special genes
+
+- Quick reflectes: Quicker aim time
+- Cover Expert: Extra Bonus for being in Cover
+- Digitigrade Feet: Perfers to walk on their toes keeping a light and mobile stance. 
+- Thick Rodent tail: A thick rodent's tail which assists complex manuvers.
+- Sharp nails: Their nails grow larger and sharper, granting a minor bonus in close combat
+- Adaptation Drug Compatability: The effects of adaptation drugs last longer in their system.
+- Fragile Hormonal Balance: Increased chance for overdoses and addictions.
+
+## Glasses Framework
+
+Adds glasses which fight near sightedness and improves sight; some can even add protection.
+
+- Simple glasses: removes near sightedness
+- Tactical googles: Improves sight
+- Advanced Tactical Googles: Majorly improves sight and accuracy
+
+## Items
+
+- half-mask respirator: A light air-purifying device protecting from danergous toxins in the air. Can be worn with helmets.
+- Auto-injector: A heavy pack filled with life saving medical drugs, can be filled with advanced medicine to prevent infections and slow bleeding. also passively Reduces pain. 
+- Advanced auto-injector: A heavy pack filled with glitterworld medical wonders preventing pain, infections, and bleeding. Evens passively heals wounds and prevents diseases. Fights poisons, venoms, and acids.
+- Light SMG: A light and quick smg with quick aiming times, also housing an extended magazine permiting long bursts of fire. Fights poisons, venoms, and acids.

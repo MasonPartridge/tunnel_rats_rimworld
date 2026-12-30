@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Source.csproj" Id="21bae7f3-d45a-432e-999e-bb88191a0f13">
+    <BuildType Solution="Debug|*" Project="Release" />
+    <BuildType Solution="Release|*" Project="Debug" />
+  </Project>
+</Solution>
